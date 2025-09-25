@@ -3,7 +3,7 @@
 **Выполнил:** Липатова Лидия  
 **Позиция:** Fullstack Developer
 
-## 📋 Оглавление
+## Оглавление
 1. [Задание №1: Frontend](#задание-1-frontend)
 2. [Задание №2: SQL](#задание-2-sql)
 3. [Задание №3: Backend](#задание-3-backend)
@@ -27,7 +27,7 @@
 - CSS3 - стилизация
 - Google Fonts (Montserrat) - шрифты
 
-### 📸 Скриншоты Frontend
+### Скриншоты Frontend
 
 **Главная страница с списком пользователей**  
 <img src="./screenshots/front1.jpg" width="700">
@@ -62,7 +62,7 @@
 ### Решение
 Файл с запросом: `test2/test_query.sql`
 
-### 📊 Результирующая таблица и время выполнения
+### Результирующая таблица и время выполнения
 Скриншот выполнения запроса в SSMS:
 
 <img src="./screenshots/result.jpg" width="700">
@@ -81,7 +81,7 @@
 
 Код реализует XQuery запрос к таблице `collaborators` для получения поля `fullname` и выводит список сотрудников.
 
-### 🖥️ Скриншот работы Backend
+### Скриншот работы Backend
 Страница со списком сотрудников в WebSoft HCM:
 <img src="./screenshots/WebSoft.jpg" width="700">
 
@@ -90,6 +90,6 @@
 2. Скопировать файл `index.html` в директорию `WebSoft...\WebSoftServer\wt\web\`.
 3. Открыть в браузере страницу http://localhost/index.html.
 
-## 📞 Контакты
+## Контакты
 Email: lipatovala@bk.ru
 Telegram: @lidalipa
